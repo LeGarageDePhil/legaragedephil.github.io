@@ -7,8 +7,8 @@
   "en": "Discover my other free programs on the shop.",
   "taille": 14,
   "gras": false,
-  "couleurTexte": "",
-  "couleurFond": "",
+  "couleurTexte": "#FFFFFF",
+  "couleurFond": "#C62828",
   "defilement": true,
   "vitesse": 60
 }
