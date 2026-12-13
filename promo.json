@@ -20,4 +20,10 @@
   "dureeTransition": 1,
   "note_transition": "gauche, droite, haut ou bas = côté d'où arrive la nouvelle image",
   "positionImages": "droite"
+  "miseAJour": {
+    "version": "1.0.1",
+    "url": "https://github.com/LeGarageDePhil/UI2AI/releases/latest",
+    "fr": "Nouvelle version {version} disponible : cliquez pour la télécharger.",
+    "en": "New version {version} available: click to download it."
+  }
 }
