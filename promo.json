@@ -5,10 +5,16 @@
   "image": "",
   "fr": "Découvrez mes autres programmes gratuits sur la boutique.",
   "en": "Discover my other free programs on the shop.",
-  "taille": 14,
+  "taille": 12,
   "gras": false,
-  "couleurTexte": "#FFD34E",
-  "couleurFond": "#7A1FA2",
+  "couleurTexte": "#FFFFFF",
+  "couleurFond": "#C62828",
   "defilement": true,
-  "vitesse": 60
+  "vitesse": 60,
+  "images": [],
+  "dureeImage": 5,
+  "transition": "gauche",
+  "dureeTransition": 0.6,
+  "note_transition": "gauche, droite, haut ou bas = côté d'où arrive la nouvelle image"
 }
+
