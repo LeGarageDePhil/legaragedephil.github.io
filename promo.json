@@ -9,6 +9,6 @@
   "gras": false,
   "couleurTexte": "",
   "couleurFond": "",
-  "defilement": false,
+  "defilement": true,
   "vitesse": 60
 }
