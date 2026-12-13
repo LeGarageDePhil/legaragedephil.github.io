@@ -1,0 +1,21 @@
+{
+  "programmes": [
+    {
+      "id": "ui2ai",
+      "nom": "UI2AI",
+      "version": "1.0",
+      "plateforme": "Windows",
+      "gratuit": true,
+      "telechargement": "https://github.com/LeGarageDePhil/legaragedephil.github.io/releases/latest",
+      "image": "",
+      "fr": {
+        "resume": "Préparez vos demandes à l'IA à partir de l'interface de vos applications.",
+        "description": "UI2AI vous aide à repérer les contrôles d'une interface, à les décrire, puis à exporter le tout en PDF pour le donner à une IA. Gratuit, en plusieurs langues."
+      },
+      "en": {
+        "resume": "Prepare your AI requests from your applications' interface.",
+        "description": "UI2AI helps you pick out the controls of an interface, describe them, then export everything as a PDF to hand to an AI. Free, in several languages."
+      }
+    }
+  ]
+}
