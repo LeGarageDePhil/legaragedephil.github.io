@@ -4,5 +4,11 @@
   "url": "https://legaragedephil.github.io/",
   "image": "",
   "fr": "Découvrez mes autres programmes gratuits sur la boutique.",
-  "en": "Discover my other free programs on the shop."
+  "en": "Discover my other free programs on the shop.",
+  "taille": 12,
+  "gras": false,
+  "couleurTexte": "",
+  "couleurFond": "",
+  "defilement": false,
+  "vitesse": 60
 }
