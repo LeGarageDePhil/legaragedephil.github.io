@@ -8,7 +8,7 @@
   "taille": 14,
   "gras": true,
   "couleurTexte": "#FFFFFF",
-  "couleurFond": "#00000",
+  "couleurFond": "#000000",
   "defilement": true,
   "vitesse": 60,
   "images": [
