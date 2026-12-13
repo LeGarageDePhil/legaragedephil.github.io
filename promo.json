@@ -11,8 +11,10 @@
   "couleurFond": "#C62828",
   "defilement": true,
   "vitesse": 60,
-  "images": ["https://legaragedephil.github.io/ImagesPUB/pub1.png",
-  "https://legaragedephil.github.io/ImagesPUB/pub2.png" ],
+  "images": [
+    "https://legaragedephil.github.io/ImagesPUB/pub1.png",
+    "https://legaragedephil.github.io/ImagesPUB/pub2.png"
+  ],
   "dureeImage": 5,
   "transition": "gauche",
   "dureeTransition": 0.6,
