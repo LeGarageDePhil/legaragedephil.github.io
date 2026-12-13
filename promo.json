@@ -5,10 +5,10 @@
   "image": "",
   "fr": "Découvrez mes autres programmes gratuits sur la boutique.",
   "en": "Discover my other free programs on the shop.",
-  "taille": 12,
-  "gras": false,
+  "taille": 14,
+  "gras": true,
   "couleurTexte": "#FFFFFF",
-  "couleurFond": "#C62828",
+  "couleurFond": "#00000",
   "defilement": true,
   "vitesse": 60,
   "images": [
