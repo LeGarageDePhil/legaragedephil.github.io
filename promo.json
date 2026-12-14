@@ -20,10 +20,14 @@
   "dureeTransition": 1,
   "note_transition": "gauche, droite, haut ou bas = côté d'où arrive la nouvelle image",
   "positionImages": "droite",
-  "miseAJour": {
-    "version": "9.9.9",
-    "url": "https://github.com/LeGarageDePhil/UI2AI/releases/latest",
-    "fr": "Nouvelle version {version} disponible : cliquez pour la télécharger.",
-    "en": "New version {version} available: click to download it."
-  }
+  "miseAJour": [
+    {
+      "programme": "UI2AI",
+      "version": "1.0.1",
+      "url": "https://github.com/LeGarageDePhil/UI2AI/releases/latest",
+      "fr": "Nouvelle version {version} disponible : cliquez pour la télécharger.",
+      "en": "New version {version} available: click to download it.",
+      "couleurTexte": "#FFFFFF",
+      "couleurFond": "#B00020"
+    }
 }
