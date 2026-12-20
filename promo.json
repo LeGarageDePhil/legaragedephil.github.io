@@ -2,7 +2,6 @@
   "actif": true,
   "version": 2,
   "url": "https://legaragedephil.github.io/",
-  "image": "",
   "fr": "Découvrez mes autres programmes gratuits sur la boutique.",
   "en": "Discover my other free programs on the shop.",
   "taille": 14,
@@ -15,11 +14,10 @@
     "https://legaragedephil.github.io/ImagesPUB/pub1.png",
     "https://legaragedephil.github.io/ImagesPUB/pub2.png"
   ],
+  "positionImages": "droite",
   "dureeImage": 5,
   "transition": "haut",
   "dureeTransition": 1,
-  "note_transition": "gauche, droite, haut ou bas = côté d'où arrive la nouvelle image",
-  "positionImages": "droite",
   "miseAJour": [
     {
       "programme": "UI2AI",
@@ -30,4 +28,5 @@
       "couleurTexte": "#FFFFFF",
       "couleurFond": "#B00020"
     }
+  ]
 }
