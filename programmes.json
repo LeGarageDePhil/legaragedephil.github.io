@@ -3,7 +3,7 @@
     {
       "id": "ui2ai",
       "nom": "UI2AI",
-      "version": "1.0",
+      "version": "1.0.1",
       "plateforme": "Windows",
       "gratuit": true,
       "telechargement": "https://github.com/LeGarageDePhil/UI2AI/releases/latest/download/UI2AI-Setup.exe",
