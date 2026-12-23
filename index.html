@@ -1,103 +1,22 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Le Garage de Phil — programmes gratuits</title>
-<meta name="description" content="Petits programmes gratuits pour Windows, à télécharger. Le Garage de Phil.">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<style>
-:root{--fond:#05080c;--carte:#0e151d;--bord:#22303e;--texte:#eef2f6;--doux:#a9b6c3;--jaune:#f5c842;--bleu:#3d8fea}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fond);color:var(--texte);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
-a{color:var(--bleu)}
-.cote{max-width:980px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--bord)}
-header .cote{display:flex;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-header img{width:56px;height:56px;border-radius:14px}
-.nom{font-size:1.25rem;font-weight:800;letter-spacing:.01em}
-.nom small{display:block;font-weight:500;font-size:.85rem;color:var(--doux)}
-.langue{margin-left:auto;display:flex;gap:6px}
-.langue button{background:none;border:1px solid var(--bord);color:var(--doux);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer;min-height:36px}
-.langue button[aria-pressed="true"]{border-color:var(--jaune);color:var(--jaune)}
-.accueil{padding:56px 0 24px}
-.accueil h1{font-size:clamp(1.7rem,4.5vw,2.6rem);margin:0 0 12px;line-height:1.15}
-.accueil p{color:var(--doux);max-width:640px;margin:0;font-size:1.05rem}
-.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding:24px 0 56px}
-.carte{background:var(--carte);border:1px solid var(--bord);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px}
-.vignette{height:130px;border-radius:12px;background:linear-gradient(135deg,#0b2a55,#05080c);display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:800;color:var(--jaune);overflow:hidden}
-.vignette img{width:100%;height:100%;object-fit:cover}
-.carte h2{margin:0;font-size:1.3rem}
-.meta{color:var(--doux);font-size:.9rem;display:flex;gap:10px;flex-wrap:wrap}
-.pastille{border:1px solid var(--jaune);color:var(--jaune);border-radius:999px;padding:1px 10px;font-size:.8rem}
-.carte p{margin:0;color:var(--doux)}
-.bouton{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--jaune);color:#111;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 18px;min-height:46px}
-.bouton:hover{filter:brightness(1.08)}
-.soutien{border-top:1px solid var(--bord);padding:36px 0;text-align:center;color:var(--doux)}
-.soutien a.don{display:inline-block;margin-top:10px;border:1px solid var(--bleu);color:var(--texte);text-decoration:none;border-radius:12px;padding:10px 18px}
-footer{border-top:1px solid var(--bord);padding:22px 0;color:var(--doux);font-size:.9rem}
-footer .cote{display:flex;gap:18px;flex-wrap:wrap}
-.vide{color:var(--doux);padding:24px 0}
-</style>
+<title>UI2AI — Le Garage de Phil</title>
+<meta name="description" content="UI2AI : décrivez vos idées de logiciels à une IA grâce à une interface claire. Gratuit pour Windows.">
+<link rel="icon" href="../assets/logo-256.png">
+<link rel="stylesheet" href="../assets/site.css">
 </head>
 <body>
-<header><div class="cote">
-<img src="assets/logo-256.png" alt="Logo Le Garage de Phil">
-<div class="nom">Le Garage de Phil<small data-t="slogan"></small></div>
-<div class="langue" role="group" aria-label="Langue / Language">
-<button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button>
-</div></div></header>
-
-<main class="cote">
-<section class="accueil">
-<h1 data-t="titre"></h1>
-<p data-t="intro"></p>
-</section>
-<section class="grille" id="grille" aria-live="polite"></section>
-</main>
-
-<section class="soutien"><div class="cote">
-<div data-t="soutien"></div>
-<a class="don" href="https://ko-fi.com/legaragedephil" rel="noopener" data-t="donBtn"></a>
-</div></section>
-
-<footer><div class="cote">
-<span>© Le Garage de Phil</span>
-<a href="confidentialite.html" data-t="confid"></a>
-<a href="mailto:legaragedephil@gmail.com" data-t="contact"></a>
-</div></footer>
-
-<script>
-const T={
- fr:{slogan:"Petits programmes pour Windows",titre:"Des programmes simples, gratuits, à télécharger.",intro:"Créés par un particulier, pour rendre service. Choisissez, téléchargez, c'est tout.",telecharger:"Télécharger",gratuit:"Gratuit",soutien:"Mes programmes sont gratuits. Si l'un d'eux vous rend service, un don libre m'aide à continuer.",donBtn:"♥  Soutenir l'auteur",confid:"Confidentialité",contact:"Contact",vide:"Aucun programme pour le moment."},
- en:{slogan:"Small programs for Windows",titre:"Simple, free programs to download.",intro:"Made by an individual, to be helpful. Pick one, download it, that's all.",telecharger:"Download",gratuit:"Free",soutien:"My programs are free. If one of them helps you, a voluntary donation helps me keep going.",donBtn:"♥  Support the author",confid:"Privacy",contact:"Contact",vide:"No programs yet."}
-};
-let langue=(localStorage.getItem("langue")||(navigator.language||"fr").slice(0,2))==="en"?"en":"fr";
-let programmes=[];
-function rendre(){
-  document.documentElement.lang=langue;
-  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[langue][e.dataset.t]);
-  document.querySelectorAll(".langue button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===langue));
-  const g=document.getElementById("grille");g.textContent="";
-  if(!programmes.length){const d=document.createElement("p");d.className="vide";d.textContent=T[langue].vide;g.append(d);return}
-  for(const p of programmes){
-    const t=p[langue]||p.fr, c=document.createElement("article");c.className="carte";
-    const v=document.createElement("div");v.className="vignette";
-    if(p.image){const i=document.createElement("img");i.src=p.image;i.alt="";v.append(i)}else v.textContent=p.nom;
-    const h=document.createElement("h2");h.textContent=p.nom;
-    const m=document.createElement("div");m.className="meta";
-    const s1=document.createElement("span");s1.textContent="v"+p.version+" · "+p.plateforme;m.append(s1);
-    if(p.gratuit){const s2=document.createElement("span");s2.className="pastille";s2.textContent=T[langue].gratuit;m.append(s2)}
-    const r=document.createElement("p");r.textContent=t.description||t.resume;
-    const a=document.createElement("a");a.className="bouton";a.textContent=T[langue].telecharger;
-    const u=String(p.telechargement||"");
-    if(u.startsWith("https://")){a.href=u;a.rel="noopener"}else a.setAttribute("aria-disabled","true");
-    c.append(v,h,m,r,a);g.append(c);
-  }
-}
-document.querySelectorAll(".langue button").forEach(b=>b.addEventListener("click",()=>{langue=b.dataset.l;localStorage.setItem("langue",langue);rendre()}));
-fetch("programmes.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{programmes=j.programmes||[];rendre()}).catch(()=>rendre());
-rendre();
-</script>
+<div class="page">
+  <header id="entete"></header>
+  <div class="filet"></div>
+  <main id="contenu"><p class="vide">…</p></main>
+</div>
+<footer id="pied"></footer>
+<script>window.ID_PRODUIT = 'ui2ai';</script>
+<script src="../assets/site.js"></script>
+<script src="../assets/produit.js"></script>
 </body>
 </html>
