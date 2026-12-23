@@ -1,0 +1,89 @@
+{
+  "programmes": [
+    {
+      "id": "ui2ai",
+      "nom": "UI2AI",
+      "version": "1.0.1",
+      "plateforme": [
+        "Windows"
+      ],
+      "gratuit": true,
+      "telechargement": {
+        "Windows": "https://github.com/LeGarageDePhil/UI2AI/releases/latest/download/UI2AI-Setup.exe"
+      },
+      "image": "ressources/ui2ai/icone.png",
+      "fr": {
+        "resume": "Conception de logiciels grâce à l'IA.",
+        "description": "UI2AI vous aide à repérer les contrôles d'une interface, à les décrire, puis à exporter le tout en PDF pour le donner à une IA. Gratuit, en plusieurs langues."
+      },
+      "en": {
+        "resume": "Software design with the help of AI.",
+        "description": "UI2AI helps you pick out the controls of an interface, describe them, then export everything as a PDF to hand to an AI. Free, in several languages."
+      },
+      "fiche": {
+        "fr": [
+          {
+            "titre": "De l'idée au logiciel",
+            "texte": "Vous avez une idée de logiciel, mais vous ne savez pas programmer ? UI2AI est fait pour vous. Il vous aide à décrire votre idée clairement — chaque fenêtre, chaque bouton, chaque champ — pour qu'une IA puisse la comprendre et la transformer en vrai programme."
+          },
+          {
+            "titre": "Une interface pour parler à l'IA",
+            "texte": "UI2AI n'écrit pas le logiciel à votre place et ne le compile pas : c'est une interface pour expliquer à une IA, avec précision, ce que vous souhaitez. Vous décrivez, UI2AI prépare des demandes et des PDF clairs, vous les donnez à l'IA de votre choix. C'est elle qui programme ; vous compilez ensuite le résultat avec votre propre outil, et vous pouvez revenir lui transmettre les éventuelles erreurs pour qu'elle les corrige."
+          },
+          {
+            "titre": "Comment ça marche",
+            "numerote": true,
+            "liste": [
+              "Créez un projet et indiquez ce que vous voulez réaliser, la plateforme et le langage visés — ou demandez à l'IA de vous conseiller.",
+              "Ajoutez vos écrans et leurs contrôles : boutons, listes, champs de saisie, tableaux, panneaux à onglets…",
+              "Précisez les styles, les règles et l'ordre de navigation.",
+              "Exportez le tout en PDF et en demandes prêtes à envoyer à l'IA.",
+              "Compilez le programme obtenu et, s'il y a des erreurs, renvoyez-les à l'IA pour qu'elle les corrige."
+            ]
+          },
+          {
+            "titre": "Ce que vous y trouverez",
+            "liste": [
+              "De nombreux langages et plateformes proposés d'office — et vous pouvez en saisir d'autres",
+              "Trois ambiances : Clair, Sombre et Mi-Teinte",
+              "Une interface en français, anglais, espagnol, allemand et italien — et vous pouvez la traduire dans votre propre langue",
+              "Des notices d'aide intégrées, grâce aux petits boutons « ? »",
+              "Gratuit, sans compte à créer : vos projets restent sur votre ordinateur"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "titre": "From idea to software",
+            "texte": "Got an idea for a program but don't know how to code? UI2AI is made for you. It helps you describe your idea clearly — every window, every button, every field — so an AI can understand it and turn it into a real program."
+          },
+          {
+            "titre": "An interface to talk to the AI",
+            "texte": "UI2AI doesn't write the software for you and doesn't compile it: it's an interface to explain to an AI, precisely, what you want. You describe, UI2AI prepares clear requests and PDFs, and you hand them to the AI of your choice. The AI does the programming; you then compile the result with your own tool, and you can go back and pass it any errors so it can fix them."
+          },
+          {
+            "titre": "How it works",
+            "numerote": true,
+            "liste": [
+              "Create a project and say what you want to build, plus the target platform and language — or ask the AI to advise you.",
+              "Add your screens and their controls: buttons, lists, input fields, tables, tabbed panels…",
+              "Specify styles, rules and navigation order.",
+              "Export everything as a PDF and as requests ready to send to the AI.",
+              "Compile the resulting program and, if there are errors, send them back to the AI so it can fix them."
+            ]
+          },
+          {
+            "titre": "What you'll find inside",
+            "liste": [
+              "Many languages and platforms offered from the start — and you can type in others",
+              "Three moods: Light, Dark and Mid-tone",
+              "An interface in French, English, Spanish, German and Italian — and you can translate it into your own language",
+              "Built-in help notices, thanks to the little “?” buttons",
+              "Free, no account to create: your projects stay on your computer"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
